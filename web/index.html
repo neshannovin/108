@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'unsafe-eval'; connect-src 'self' https://huggingface.co https://*.huggingface.co https://*.hf.co; object-src 'none'; base-uri 'none'">
+<title>آوا</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header><strong>◖ آوا</strong><span>پردازش روی دستگاه</span></header>
+<nav><button id="dict" class="active">گفتار به متن</button><button id="both">ترجمه به انگلیسی</button></nav>
+<section><div>متن فارسی <button id="copy">کپی</button><button id="save">ذخیره</button></div>
+<textarea id="fa" placeholder="برای شروع، دکمهٔ ضبط را بزنید…" spellcheck="false"></textarea></section>
+<section id="english" hidden><div>ترجمهٔ انگلیسی <button id="copyEn">کپی</button></div>
+<textarea id="en" dir="ltr" readonly placeholder="English"></textarea></section>
+<p id="status" role="status"></p>
+<button id="record" disabled>شروع ضبط</button>
+<details id="settings"><summary>مدل‌ها و تنظیمات</summary>
+<p id="info"></p><button id="get">دانلود یا ادامه</button> <button id="check">بررسی سلامت</button>
+<label id="keys" hidden>میانبر سراسری <select id="shortcut" dir="ltr"><option>Ctrl + Shift + Space</option><option>Ctrl + Alt + Space</option><option>Ctrl + Shift + F9</option><option>Alt + F9</option></select></label>
+</details>
+</main>
+<script src="models.js"></script><script src="engine.js"></script><script src="app.js"></script>
+</html>
